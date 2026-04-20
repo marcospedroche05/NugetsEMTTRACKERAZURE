@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <Title>NugetEMTTRACKERAZURE</Title>
-    <PackageIcon>emtLogo.png</PackageIcon>
+    <PackageIcon></PackageIcon>
     <PackageTags>emt;cercanias;mpp;emttracker;buses;trenes</PackageTags>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
     <Version>1.0.1</Version>
