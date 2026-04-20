@@ -8,14 +8,8 @@
     <PackageIcon>emtLogo.png</PackageIcon>
     <PackageTags>emt;cercanias;mpp;emttracker;buses;trenes</PackageTags>
     <GeneratePackageOnBuild>True</GeneratePackageOnBuild>
+    <Version>1.0.1</Version>
   </PropertyGroup>
-
-  <ItemGroup>
-    <None Include="..\..\..\emtLogo.png">
-      <Pack>True</Pack>
-      <PackagePath>\</PackagePath>
-    </None>
-  </ItemGroup>
 
   <ItemGroup>
     <PackageReference Include="CsvHelper" Version="33.1.0" />
